@@ -29,7 +29,7 @@ Ver [`hardware/lista_materiales.md`](hardware/lista_materiales.md). Resumen: Ard
 | HC-SR04 ECHO | D9 |
 | Buzzer | D10 |
 
-Esquema: [`hardware/esquema_conexion.png`](hardware/esquema_conexion.png). Todos los GND deben estar unidos. Los servos se alimentan con una fuente regulada de 5 V y no desde el pin del Nano.
+Esquema: [`hardware/esquema_conexion.png`](hardware/esquema_conexion.png). Todos los GND deben estar unidos.
 
 > ⚠️ Desconecta la alimentación externa antes de conectar el cable USB al computador.
 
