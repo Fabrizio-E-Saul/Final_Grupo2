@@ -1,0 +1,16 @@
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+# Arduino
+build/
+# Archivos pesados o privados
+*.mp4
+*.mov
+*.env
