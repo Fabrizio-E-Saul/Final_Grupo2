@@ -6,10 +6,10 @@
 
 | Servo | Pin | `trim` (grados) |
 |---|---|---|
-| Pie izquierdo | D4 | [COMPLETAR] |
-| Pie derecho | D5 | [COMPLETAR] |
-| Pierna izquierda | D6 | [COMPLETAR] |
-| Pierna derecha | D7 | [COMPLETAR] |
+| Pie izquierdo | D4 | 90 |
+| Pie derecho | D5 | 90 |
+| Pierna izquierda | D6 | 90 |
+| Pierna derecha | D7 | 90 |
 
 `SENTIDO` usado: [1 / -1]
 
